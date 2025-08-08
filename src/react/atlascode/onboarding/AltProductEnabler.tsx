@@ -11,7 +11,7 @@ const useStyles = makeStyles((theme) => ({
     },
     label: {
         fontSize: 70,
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
         //'Primary' in dark mode is not white, which creates too low of a contrast
     },
     button: {
@@ -65,7 +65,7 @@ export const AltProductEnabler: React.FunctionComponent<AltProductEnablerProps> 
         <Tooltip title={enabled ? `Disable ${label} features` : `Enable ${label} features`}>
             <ToggleButton className={classes.button} onClick={handleToggle} selected={enabled}>
                 <Grid container direction="column">
-                    <Grid container direction="row" alignItems="center" justify="center" spacing={1}>
+                    <Grid container direction="row" alignItems="center" justifyContent="center" spacing={1}>
                         <Grid item>
                             <Typography className={classes.label}>{label}</Typography>
                         </Grid>

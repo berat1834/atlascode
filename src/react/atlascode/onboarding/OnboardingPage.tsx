@@ -29,9 +29,9 @@ const useStyles = makeStyles((theme: Theme) => ({
     },
     backButton: {
         marginRight: theme.spacing(1),
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
         '&:hover': {
-            color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
+            color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
         },
     },
     pageContent: {

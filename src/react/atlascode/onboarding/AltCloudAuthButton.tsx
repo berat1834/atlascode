@@ -13,13 +13,13 @@ const useStyles = makeStyles((theme) => ({
     },
     label: {
         fontSize: 70,
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
         // White is chosen for light mode because it creates a nice "sky" effect when paired with a white cloud and blue (primary) background
     },
     productIcon: {
         marginTop: 16, //Needs to be pushed down 16px to look centered
         fontSize: 70,
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
     },
     button: {
         padding: 0,
@@ -27,7 +27,7 @@ const useStyles = makeStyles((theme) => ({
         width: '100%',
         height: '100%',
         textAlign: 'center',
-        backgroundColor: theme.palette.type === 'dark' ? theme.palette.primary.dark : theme.palette.primary.light,
+        backgroundColor: theme.palette.mode === 'dark' ? theme.palette.primary.dark : theme.palette.primary.light,
     },
     buttonSubtext: {
         fontSize: 30,
@@ -62,7 +62,7 @@ export const AltCloudAuthButton: React.FunctionComponent<AltCloudAuthButtonProps
                 onClick={handleCloudProd}
             >
                 <Grid container direction="column">
-                    <Grid container direction="row" alignItems="center" justify="center" spacing={3}>
+                    <Grid container direction="row" alignItems="center" justifyContent="center" spacing={3}>
                         <Grid item>
                             <Typography className={classes.label}>{product.name}</Typography>
                         </Grid>

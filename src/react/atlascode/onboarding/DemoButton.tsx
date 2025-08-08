@@ -14,9 +14,9 @@ const useStyles = makeStyles((theme: Theme) => ({
         height: '100%',
         textTransform: 'none',
         backgroundColor: theme.palette.background.paper,
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
         '&:hover': {
-            color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
+            color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
         },
     },
     gifBox: {
@@ -58,7 +58,7 @@ export const DemoButton: React.FunctionComponent<DemoButtonProps> = ({
         <Button className={classes.button} onClick={handleClick}>
             <Box className={classes.demoBox}>
                 <Box hidden={imageLoaded}>
-                    <Skeleton variant="rect" width="100%" height="200px" />
+                    <Skeleton variant="rectangular" width="100%" height="200px" />
                 </Box>
                 <Box hidden={!imageLoaded}>
                     <img

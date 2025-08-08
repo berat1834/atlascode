@@ -24,9 +24,9 @@ const useStyles = makeStyles((theme) => ({
         width: '100%',
         height: '100%',
         background: theme.palette.action.disabled,
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
         '&:hover': {
-            color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
+            color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
         },
     },
     buttonSubtext: {
@@ -54,7 +54,7 @@ export const AltServerAuthButton: React.FunctionComponent<AltServerAuthButtonPro
         <Tooltip title={'Opens a dialog window to log in with custom instance'}>
             <Button variant="contained" className={classes.button} onClick={openProductAuth}>
                 <Grid container direction="column">
-                    <Grid container direction="row" alignItems="center" justify="center" spacing={3}>
+                    <Grid container direction="row" alignItems="center" justifyContent="center" spacing={3}>
                         <Grid item>
                             <Typography className={classes.label}>Custom</Typography>
                         </Grid>

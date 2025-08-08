@@ -17,13 +17,13 @@ const useStyles = makeStyles((theme: Theme) => ({
         textTransform: 'none',
         background: theme.palette.background.paper,
         fontSize: 50,
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
         '&:hover': {
-            color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
+            color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : 'white',
         },
     },
     landingPageTextColor: {
-        color: theme.palette.type === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
+        color: theme.palette.mode === 'dark' ? lighten(theme.palette.text.primary, 1) : theme.palette.text.primary,
     },
     addSitesIcon: {
         marginTop: 28, //Adjust icon down because it's off center
@@ -76,7 +76,7 @@ export const LandingPage: React.FunctionComponent<LandingPageProps> = ({
                 onClose={handleModalClose}
                 action={handleModalAction}
             />
-            <Grid container spacing={3} direction="row" justify="center">
+            <Grid container spacing={3} direction="row" justifyContent="center">
                 <Grid item xs={12}>
                     <Typography variant="h1" align="center">
                         You're ready to get started! {<CheckCircleIcon fontSize={'large'} htmlColor={'#07b82b'} />}
@@ -92,7 +92,7 @@ export const LandingPage: React.FunctionComponent<LandingPageProps> = ({
                         <b>Press the buttons below to try out a common action!</b>
                     </Typography>
                 </Grid>
-                <Grid container xs={12} direction="row" justify="center" spacing={3}>
+                <Grid container xs={12} direction="row" justifyContent="center" spacing={3}>
                     <Grid
                         hidden={!(jiraEnabled && jiraSitesConfigured)}
                         item
@@ -176,7 +176,7 @@ export const LandingPage: React.FunctionComponent<LandingPageProps> = ({
                         Need to authenticate with multiple sites? We've got you covered.
                     </Typography>
                 </Grid>
-                <Grid container xs={12} direction="row" justify="center" spacing={2}>
+                <Grid container xs={12} direction="row" justifyContent="center" spacing={2}>
                     <Grid item hidden={!jiraEnabled} lg={5} md={8} sm={12} xs={12} alignItems={'flex-end'}>
                         <Button
                             className={classes.landingPageButton}
@@ -184,7 +184,7 @@ export const LandingPage: React.FunctionComponent<LandingPageProps> = ({
                             color="primary"
                             onClick={() => controller.openSettings(ConfigSection.Jira, ConfigSubSection.Auth)}
                         >
-                            <Grid container direction="row" alignItems="center" justify="center" spacing={1}>
+                            <Grid container direction="row" alignItems="center" justifyContent="center" spacing={1}>
                                 <Grid item>Add Jira Sites</Grid>
                                 <Grid item>{<JiraIcon fontSize={'inherit'} className={classes.addSitesIcon} />}</Grid>
                             </Grid>
@@ -198,7 +198,7 @@ export const LandingPage: React.FunctionComponent<LandingPageProps> = ({
                             color="primary"
                             onClick={() => controller.openSettings(ConfigSection.Bitbucket, ConfigSubSection.Auth)}
                         >
-                            <Grid container direction="row" alignItems="center" justify="center" spacing={1}>
+                            <Grid container direction="row" alignItems="center" justifyContent="center" spacing={1}>
                                 <Grid item>Add Bitbucket Sites</Grid>
                                 <Grid item>
                                     {<BitbucketIcon fontSize={'inherit'} className={classes.addSitesIcon} />}
@@ -216,7 +216,7 @@ export const LandingPage: React.FunctionComponent<LandingPageProps> = ({
                             Do you use Slack, Google Sheets, Excel, Teams, or Outlook? Check out our other Integrations!
                         </Typography>
                     </Grid>
-                    <Grid container xs={12} direction="row" alignItems="center" justify="center">
+                    <Grid container xs={12} direction="row" alignItems="center" justifyContent="center">
                         <Grid item lg={5} md={8} sm={12} xs={12}>
                             <Button
                                 onClick={() => controller.openLink(KnownLinkID.Integrations)}

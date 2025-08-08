@@ -1,6 +1,7 @@
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import { ToggleButton } from '@mui/lab';
-import { Box, Grid, lighten, makeStyles, Tooltip, Typography } from '@mui/material';
+import { Box, Grid, lighten, Tooltip, Typography } from '@mui/material';
+import { makeStyles } from '@mui/styles';
 import React, { useCallback } from 'react';
 
 const useStyles = makeStyles((theme) => ({

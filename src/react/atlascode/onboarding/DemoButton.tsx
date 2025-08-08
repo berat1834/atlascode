@@ -1,5 +1,6 @@
 import Skeleton from '@mui/lab/Skeleton';
-import { Box, Button, lighten, makeStyles, Theme, Typography } from '@mui/material';
+import { Box, Button, lighten, Theme, Typography } from '@mui/material';
+import { makeStyles } from '@mui/styles';
 import React, { useCallback, useState } from 'react';
 
 const useStyles = makeStyles((theme: Theme) => ({

@@ -1,5 +1,6 @@
 import CloudIcon from '@mui/icons-material/Cloud';
-import { Button, Grid, lighten, makeStyles, Tooltip, Typography } from '@mui/material';
+import { Button, Grid, lighten, Tooltip, Typography } from '@mui/material';
+import { makeStyles } from '@mui/styles';
 import React, { useCallback, useContext } from 'react';
 
 import { AuthInfoState, emptyUserInfo, Product, ProductJira } from '../../../atlclients/authInfo';

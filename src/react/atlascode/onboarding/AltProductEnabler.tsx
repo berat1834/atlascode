@@ -1,6 +1,6 @@
-import { Box, Grid, lighten, makeStyles, Tooltip, Typography } from '@material-ui/core';
-import CheckCircleIcon from '@material-ui/icons/CheckCircle';
-import { ToggleButton } from '@material-ui/lab';
+import CheckCircleIcon from '@mui/icons-material/CheckCircle';
+import { ToggleButton } from '@mui/lab';
+import { Box, Grid, lighten, makeStyles, Tooltip, Typography } from '@mui/material';
 import React, { useCallback } from 'react';
 
 const useStyles = makeStyles((theme) => ({

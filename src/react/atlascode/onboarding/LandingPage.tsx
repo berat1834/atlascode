@@ -1,6 +1,6 @@
 import { JiraIcon } from '@atlassianlabs/guipi-jira-components';
-import { Button, Grid, lighten, makeStyles, Theme, Typography } from '@material-ui/core';
-import CheckCircleIcon from '@material-ui/icons/CheckCircle';
+import CheckCircleIcon from '@mui/icons-material/CheckCircle';
+import { Button, Grid, lighten, makeStyles, Theme, Typography } from '@mui/material';
 import React, { useCallback, useContext, useState } from 'react';
 
 import { KnownLinkID } from '../../../lib/ipc/models/common';

@@ -1,4 +1,4 @@
-import { Box, Container, lighten, makeStyles, Step, StepLabel, Stepper, Theme } from '@material-ui/core';
+import { Box, Container, lighten, makeStyles, Step, StepLabel, Stepper, Theme } from '@mui/material';
 import React, { useCallback, useEffect, useState } from 'react';
 
 import { AnalyticsView } from '../../../analyticsTypes';

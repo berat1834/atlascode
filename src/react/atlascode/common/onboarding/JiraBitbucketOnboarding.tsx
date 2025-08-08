@@ -1,4 +1,4 @@
-import { Box, Card, CardActionArea, CardContent, Container, Typography } from '@material-ui/core';
+import { Box, Card, CardActionArea, CardContent, Container, Typography } from '@mui/material';
 import { VSCodeButton, VSCodeRadio } from '@vscode/webview-ui-toolkit/react';
 import React, { useCallback } from 'react';
 

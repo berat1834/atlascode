@@ -1,6 +1,6 @@
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
-import { ToggleButton } from '@mui/lab';
 import { Box, Grid, lighten, Tooltip, Typography } from '@mui/material';
+import ToggleButton from '@mui/material/ToggleButton';
 import { makeStyles } from '@mui/styles';
 import React, { useCallback } from 'react';
 
@@ -47,6 +47,7 @@ export type AltProductEnablerProps = {
     onToggle: (enabled: boolean) => void;
     subtext: string;
     ProductIcon: React.ReactNode;
+    value: string;
 };
 
 export const AltProductEnabler: React.FunctionComponent<AltProductEnablerProps> = ({
@@ -55,6 +56,7 @@ export const AltProductEnabler: React.FunctionComponent<AltProductEnablerProps> 
     onToggle,
     subtext,
     ProductIcon,
+    value,
 }) => {
     const classes = useStyles();
 
@@ -64,7 +66,7 @@ export const AltProductEnabler: React.FunctionComponent<AltProductEnablerProps> 
 
     return (
         <Tooltip title={enabled ? `Disable ${label} features` : `Enable ${label} features`}>
-            <ToggleButton className={classes.button} onClick={handleToggle} selected={enabled}>
+            <ToggleButton className={classes.button} onClick={handleToggle} selected={enabled} value={value}>
                 <Grid container direction="column">
                     <Grid container direction="row" alignItems="center" justifyContent="center" spacing={1}>
                         <Grid item>

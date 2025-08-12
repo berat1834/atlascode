@@ -2,6 +2,12 @@
 
 ---
 
+## What's new in 3.9.0
+
+### Features
+
+- New QuickPick onboarding experience for newly installed users
+
 ## What's new in 3.8.9
 
 ### Features
